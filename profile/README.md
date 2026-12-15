@@ -48,6 +48,6 @@ We do not promise "100% security". We remove a whole class of attacks (PHP code 
 
 ### Links
 
-[rhpguard.io](https://rhpguard.io/) · [Audit](https://rhpguard.io/audit) · [RHP Press](https://rhpguard.io/rhp-press) · [PHP in Rust](https://rhpguard.io/php-in-rust) · [Pricing](https://rhpguard.io/pricing) · [Demo](https://rhpguard.io/demo) · [FAQ](https://github.com/rhpguard/rhpguard/blob/main/FAQ.md) · [Report a vulnerability](https://github.com/rhpguard/rhpguard/blob/main/SECURITY.md) · help@rhpguard.io
+[rhpguard.io](https://rhpguard.io/) · [Audit](https://rhpguard.io/audit) · [RHP Press](https://rhpguard.io/rhp-press) · [PHP in Rust](https://rhpguard.io/php-in-rust) · [Blog](https://rhpguard.io/blog) · [Partners](https://rhpguard.io/partners) · [Pricing](https://rhpguard.io/pricing) · [Demo](https://rhpguard.io/demo) · [FAQ](https://github.com/rhpguard/rhpguard/blob/main/FAQ.md) · [Report a vulnerability](https://github.com/rhpguard/rhpguard/blob/main/SECURITY.md) · help@rhpguard.io
 
 Created by **Sebastian Markowski** ([@seboszka](https://github.com/seboszka)). Closed source. RHP Guard and RHP Press are owned by ATRUOS sp. z o.o. (Poland).
